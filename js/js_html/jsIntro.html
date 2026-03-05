@@ -1,0 +1,83 @@
+console.log("hay.. I am connected");
+console.log("Welcome to JavaScript");
+console.log(`Welcome to JavaScript`); //backticks
+
+console.log(500); //number
+console.log("500"); //string
+
+console.log("mg mg", "kyaw kyaw", "mg mg"); //multiple arguments
+console.log("mg mg" + " " + "kyaw kyaw" + " " + "mg mg"); //string concatenation
+console.log(10 + 20); //30
+console.log(10 + "20"); //1020 (string concatenation)
+console.log(10 - 20); //-10
+
+// window.alert("Welcome to JavaScript"); //alert box  // pop up
+// alert("Welcome to JavaScript"); //same as above
+
+let name = "mg mg";
+let age = 20;
+// window.alert("Welcome to JavaScript"); //alert box  // pop up
+// alert("Welcome to JavaScript"); //same as above
+console.log(
+  //string concatenation
+  "My name is" + " " + name + " " + "and I am" + " " + age + " " + "years old."
+);
+console.log("My name is", name, "and I am", age, "years old.");
+console.log('My name is "mg mg" and I am "20" years old.');
+
+//template literals
+console.log(`My name is ${name} and I am ${age} years old.`);
+
+var num1 = 10;
+var num2 = 20;
+var sum = num1 + num2;
+console.log(sum); //30
+console.log(`${num1} + ${num2}`); //10 + 20
+console.log(`${num1 + num2}`); //30
+console.log(typeof `${num1 + num2}`); //string
+
+var a = 30;
+console.log(a);
+console.log(a);
+console.log(a);
+var a = 40; //reassign // overwrite
+console.log(a); //40
+
+let b = 50;
+console.log(b);
+console.log(b);
+console.log(b);
+b = 60; //reassign // overwrite
+console.log(b); //60
+
+// Special Escape Characters (\)
+let text = "Where're you from?";
+let text2 = 'Where\'re you from?';
+console.log(text2); //Where're you from?
+
+let text3 = "He is my \"Father\"";
+console.log(text3);
+//Single Line Comments
+
+/*
+Multi-line comments
+*/
+// 5. Self Invoking function
+(function (name) {
+  console.log(`My name is ${name}`);
+})("Aung Aung");
+
+(function (age) {
+  console.log(age);
+})(20);
+
+// Types of functions
+// 1. Manual Function
+// 2. Parameter Function
+// 3. Constructor Function (String..) တစ်ကြောင်းထဲနဲ့အပြီးရေး
+// 4. Nameless Function (Anonymous function)
+// 5. Self Invoking function
+
+// Class ကိုယူသုံးချင်ရင် Object အရင်‌ဆောက်ပေးရတယ်
+// const variable = new Date();
+

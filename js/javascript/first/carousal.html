@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Title</title>
+    <style>
+        .boxes {
+            width: 800px;
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        .box {
+            height: 200px;
+        }
+
+        #box1 {
+           background-image: url("https://upload.wikimedia.org/wikipedia/commons/0/09/Blackpink_Coachella_2023_02_%28cropped%29.jpg"); 
+        }
+
+        #box2 {
+           background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI6ppyrn7faEMOfYd4TX4kSyQOO6vZbkqaNw&s"); 
+        }
+
+        #box3 {
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdxAy67O1XWNrCKff7mqWmxn9mCYat4CuuMg&s");
+        }
+
+        #box1 {
+            background-image: url("https://upload.wikimedia.org/wikipedia/commons/0/09/Blackpink_Coachella_2023_02_%28cropped%29.jpg"); 
+       ;
+            display: none;
+        }
+        #box2 {
+             background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI6ppyrn7faEMOfYd4TX4kSyQOO6vZbkqaNw&s"); 
+       
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="controls">
+            <button id="prev">&laquo; Prev</button>
+            <button id="next">Next &raquo;</button>
+        </div>
+    </div>
+</body>
+
+<script>
+    let box = 1
+
+    // Next Button
+    function next() {                               // #box1, #box2, #box3
+        document.querySelectorAll(`.box`).forEach(b=>b.style.display='none');
+        console.log(box);
+        box++; if (box > 3) box = 1
+        document.querySelector(`#box${box}`).style.display = "block"
+        console.log(box);
+    }
+
+    // Previous Button
+    function prev() {
+        document.querySelector(`#box${box}`).style.display = "none"
+        box--; if (box < 1) box = 3
+        document.querySelector(`#box${box}`).style.display = "block"
+    }
+
+
+    document.querySelector("#next").onclick = next
+    document.querySelector("#prev").onclick = prev
+    setInterval(next, 5000);
+</script>
+
+</html>
+
+<!-- 1s = 1000ms; -->

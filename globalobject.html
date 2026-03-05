@@ -1,0 +1,73 @@
+
+        <html>
+<script>
+    // var a = 10; //function scope //global variable
+    // let b = 20; //block scope
+    // function fun1() {
+    //     var c = 30;
+    //     let d = 40;
+    //     // console.log("a =>", a);
+    //     // console.log("b =>", b);
+    //     // console.log("c =>", c);
+    //     // console.log("d =>", d);
+    //     function fun2() {
+    //         // console.log("a =>", c);
+    //         // console.log("b =>", d);
+    //         function fun3(){
+    //             // console.log("1st a =>",a)
+    //             // console.log("2nd b =>",b);
+    //         }
+    //         fun3()
+    //     }
+    //     fun2();
+    // }
+    // fun1(); //invoke
+    // // console.log(c);
+    // // console.log(d);
+    // a = 30;
+    // b = 40;
+    // console.log("a =>",a);
+    // console.log("b =>",b);
+
+    // var top = 10;
+    // console.log(top === 10); //false
+    // console.log(top); //window
+
+    // let top = 10; //error
+    // console.log(top === 10); //false
+    // console.log(top);
+
+    x = 10; //global variable
+    // console.log(x);
+    // console.log(window)
+    // let b = 20;
+    // console.log(x);
+    // console.log(b); //20
+    function hello(){
+        x = 20;
+        let b = 30;
+        console.log("b =>",b);
+        function inner(){
+            let b = 40;
+            console.log("b =>", b); //40
+        }
+        inner();//40
+        console.log("b =>", b) //30
+    }
+    hello();
+    // console.log("b =>",b) //40
+
+    const num1 = 10; //constant variable
+    console.log("num1 =>", num1)
+    num1 = 20; //error
+    console.log("num1 again =>",num1)
+
+
+</script>
+</html>
+
+<!-- 
+=>Can't declare as variable
+window
+top 
+ -->

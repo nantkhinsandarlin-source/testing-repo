@@ -1,0 +1,35 @@
+<html>
+    <script>
+        //Primative data type
+        let a=10;
+        let b=a;
+        let c="mg mg";
+        let d=c;
+        c="kyaw kyaw";
+        a++;
+        console.log("a=>",a);
+        console.log("b=>",b);
+        console.log("c=>",c);
+        console.log("d=>",d);
+        
+        //Reference data type
+        let obj1={
+          //  key:value pair
+            name:"mg mg",
+            age:20,
+        }
+        let obj2=obj1;
+        obj1.name="kyaw kyaw";
+        obj1.age=30;
+        console.log("obj1=>",obj1);
+        console.log("obj2=>",obj2);
+
+        //Method 1
+        //console.log(obj["name"]);
+        //console.log(obj["age"]);
+        //Method 2
+        //console.log(obj.name);
+        //console.log(obj.age);
+
+    </script>
+</html>

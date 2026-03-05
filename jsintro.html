@@ -1,0 +1,82 @@
+
+    <html>
+    <script>
+        let a;
+        console.log(typeof a); //undefined 
+        let b = 0;
+        console.log(typeof b); //number
+        let c = 'Hello123true';
+        console.log(typeof c); //string
+        let d = true;
+        console.log(typeof d); //boolean
+        let e = false;
+        console.log(typeof e); //boolean
+        let f = null;
+        console.log(typeof f); //object
+        let g = [1,2,3,4,5,6]; //array
+        console.log(g[4]); //5
+        console.log("Array Length =", g.length); //5
+        console.log("Array =", g[g.length-1]); //6
+
+        console.log(typeof g); //object
+        let h = {
+            name: "John",
+            age: 30,
+        }
+        console.log(typeof h); //object
+        console.log(h.name);//John
+        console.log(h["name"]); //John
+        let i = undefined;
+        console.log(typeof i);
+
+        let points = [
+            {x:0, y:0},
+            {x:1, y:1}
+        ]
+        console.log(points.length); //2
+        console.log(points[0]); //{x:0, y:0},
+        console.log(points[points.length-1]); //{x:1, y:1}
+        console.log(points[0].x) //0
+        console.log(points[1].y) //0
+
+
+        let array = [
+            [1,2,3,4],
+            {
+                name:"mg mg",
+                age : 20
+            },
+            [
+                {
+                    name:"hla hla",
+                    age :20,
+                }
+            ]
+        ]
+
+        console.log(array[0][3]);
+        console.log(array[1].name);
+        console.log(array[2][0].age);
+
+        console.log(array[2][0]);
+
+        console.log(array.length) //3
+        console.log(array[array.length-1]);
+
+    </script>
+</html>
+
+// [1,2,3,4]
+
+
+// <!-- Array => index, value
+// Array index number start from 0
+// index number => value 
+
+// 0 1 2 3 4 => index
+// [1,2,3,4,5] => value
+
+// Object => key , value -->
+// <!-- 
+// Array = [index]
+// Object = .key -->

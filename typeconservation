@@ -1,0 +1,53 @@
+
+        <html>
+    <script>
+        let a = 10;
+        let b = "100";
+        // Implicit 
+        console.log("a + b =>", a + b); //10100 =>data type (string) 
+        console.log("a * b =>", a * b); //1000 => data type (number)
+
+        // let c = Number(b);
+        let c = +b; 
+        console.log("c =>", c); //100 => data type (number)
+
+        let d; //undefined
+        console.log("undefined to number=>", +d); //NaN => Not a Number
+        console.log("undefined to string=>", ""+d); //undefined
+        console.log("undefined to boolean=>", !!d); //false
+
+        console.log("undefined to Object =>", Object(d));
+        console.log("undefined to Array =>",Array(d));
+
+        let e = null;
+        console.log("null to number =>", +e); //0
+        console.log("null to string =>", ""+e); //null
+        console.log("null to boolean =>", !!e); //false
+
+        console.log("true to number =>", +true); //1
+        console.log("true to string =>", ""+true); //"true"
+
+        console.log("false to number =>", +false); //0
+        console.log("false to string =>", ""+false); //"false"
+
+        console.log('"" to number', +""); //0
+        console.log('"" to string', ""+""); // empty
+        console.log('"" to boolean', !!""); //false
+
+        console.log('"Hello10" to number', +"Hello10"); //NaN
+        console.log('"10Hello" to number by using parseInt', parseInt("10Hello")); //10
+        console.log('"Hello10" to number by using parseInt', parseInt("Hello10")); //NaN
+    </script>
+</html>
+
+<!-- operation
+  or
+concatenation  -->
+
+<!-- 
+
+Implicit 
+Explicit
+
+  -->
+   
